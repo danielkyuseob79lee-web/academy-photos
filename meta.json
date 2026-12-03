@@ -22378,6 +22378,15 @@
     "license": "Public domain",
     "source": "Wikimedia Commons",
     "file": "world-map/1.webp"
+   },
+   {
+    "url": "https://api.openverse.org/v1/images/73d4b7c2-de8b-4944-b67d-0e5be0eb11dd/thumb/",
+    "page": "https://www.flickr.com/photos/140296773@N07/51652243274",
+    "title": "000⑨-09-29 (2021-11-03) *Seoul",
+    "creator": "Katsujiro Maekawa",
+    "license": "CC0",
+    "source": "Openverse / flickr",
+    "file": "world-map/2.webp"
    }
   ],
   "v": 4
